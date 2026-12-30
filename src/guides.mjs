@@ -3,7 +3,7 @@ const guides = {
     ['getting-started/studio', 'Read a Studio result', '查看 Studio 回测结果'],
     ['research/tushare', 'Check the seven market inputs', '检查七张行情输入表'],
     ['research/backtest', 'Audit an Alpha158 backtest', '核对 Alpha158 回测'],
-    ['plugins/management', 'Register a strategy plugin', '注册策略插件'],
+    ['plugins/management', 'Write a task plugin', '编写任务插件'],
   ],
   flowllm: [
     ['reference/interfaces/', 'CLI, HTTP, MCP and Python SDK', '通过 CLI、HTTP、MCP 和 Python SDK 调用'],

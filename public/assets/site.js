@@ -54,9 +54,10 @@ function projects() {
   })
   function followHash() {
     const id = location.hash.slice(1)
-    if (panels.some(panel => panel.id === id)) {
+    const target = panels.find(panel => panel.id === id)
+    if (target) {
       select(id)
-      find('#examples').scrollIntoView({ behavior: 'instant' })
+      target.scrollIntoView({ behavior: 'instant' })
     } else language.hash = id
   }
   for (const button of all('[data-control="project"] button')) {
@@ -70,7 +71,7 @@ function projects() {
       select(id)
       if (location.hash !== link.hash) history.pushState(null, '', link.hash)
       find(`[data-control="project"] button[value="${id}"]`).focus({ preventScroll: true })
-      find('#examples').scrollIntoView()
+      document.getElementById(id).scrollIntoView()
     })
   }
   select(panels[0].id)

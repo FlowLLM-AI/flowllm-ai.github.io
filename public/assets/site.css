@@ -14,7 +14,7 @@
   --subtle: #596477;
   --line: #121f391a;
   --blue: #0066cd;
-  --teal: #007e78;
+  --teal: #00716c;
   --violet: #4942dc;
   --control: #e9ecf1;
   --pane: #f8faff;
@@ -183,6 +183,8 @@ h2 { font-size: clamp(34px, 4.1vw, 56px); margin: 12px 0 18px }
 }
 .segmented button[aria-pressed=true] { background: var(--paper); box-shadow: 0 1px 5px #050f291c; color: var(--ink) }
 [data-control="project"] button { padding: 11px 24px; font-size: 17px }
+/* Leave the project switcher visible when following a direct example link. */
+.ready .workbench { scroll-margin-top: 7rem }
 .workbench {
   text-align: left; background: var(--paper); border-radius: 32px; margin-top: 30px; overflow: hidden;
   display: grid; grid-template-columns: 48% minmax(0, 1fr); box-shadow: 0 12px 42px -26px #183c7624;
