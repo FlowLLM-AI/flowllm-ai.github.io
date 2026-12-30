@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="128" viewBox="0 0 136 128"
+     role="img" aria-labelledby="title">
+  <title id="title">FlowLLM</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1=".8" x2="1" y2=".2">
+      <stop stop-color="#2080FE"/>
+      <stop offset=".5" stop-color="#00BBE0"/>
+      <stop offset="1" stop-color="#12DEB7"/>
+    </linearGradient>
+    <linearGradient id="middle" x1=".05" y1=".7" x2="1" y2=".3">
+      <stop stop-color="#4435DC"/>
+      <stop offset=".48" stop-color="#2669FF"/>
+      <stop offset="1" stop-color="#0DAAF1"/>
+    </linearGradient>
+    <linearGradient id="stem" x1=".9" y1="0" x2=".3" y2="1">
+      <stop stop-color="#1C54DF"/>
+      <stop offset=".55" stop-color="#364CFA"/>
+      <stop offset="1" stop-color="#7139EA"/>
+    </linearGradient>
+    <linearGradient id="wordmark" gradientUnits="userSpaceOnUse" x1="0" x2="463">
+      <stop stop-color="#19EAD8"/>
+      <stop offset=".17" stop-color="#16CFD9"/>
+      <stop offset=".44" stop-color="#179BDC"/>
+      <stop offset=".60" stop-color="#1981DE"/>
+      <stop offset=".70" stop-color="#2A6FE1"/>
+      <stop offset=".83" stop-color="#3D62DE"/>
+      <stop offset="1" stop-color="#763ED1"/>
+    </linearGradient>
+  </defs>
+  <g id="mark">
+    <path fill="url(#stem)" d="M6 117 32 37Q40 14 63 14H83L50 94C43 111 31 120 12 120H8Q5 120 6 117Z"/>
+    <path fill="url(#middle)" d="M12.5 97 19 77C25 59 39 51 57 51H99Q102 51 101 54
+      C94 72 81 81 62 81H42C29 81 19 86 12.5 97Z"/>
+    <path fill="url(#top)" d="M23.55 63 31.35 39C38 18 52 8 74 8H127Q130 8 129 11
+      C122 29 109 38 88 38H62C43 38 30 46 23.55 63Z"/>
+  </g></svg>

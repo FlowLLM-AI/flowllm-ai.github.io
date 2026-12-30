@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Finance MCP">
+  <defs><linearGradient id="tile" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#0dd6bb"/><stop offset=".44" stop-color="#079ce9"/><stop offset=".75" stop-color="#2660f6"/><stop offset="1" stop-color="#6b3ce4"/>
+    </linearGradient></defs>
+  <g id="mark">
+    <rect x="4" y="4" width="120" height="120" rx="33" fill="url(#tile)"/>
+    <rect x="8" y="8" width="112" height="112" rx="30" fill="none" stroke="#fff" stroke-width="2" opacity=".3"/>
+    <path d="M14 70Q66 62 112 18Q104 5 84 5H40Q5 5 5 41V73Z" fill="#fff" opacity=".1"/>
+    <path d="M30 40Q30 28 42 28H104L94 45Q92 48 88 48H51V92Q51 97 46 97H35Q30 97 30 92Z" fill="white"/>
+    <path d="M40.5 93V105" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <path d="M71 56V88" stroke="#9ffff3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M61 63H94L85 78H61Z" fill="#9ffff3"/>
+  </g>
+</svg>
